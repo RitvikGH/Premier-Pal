@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "PLcommandpalette (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "PLcommandpalette (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
