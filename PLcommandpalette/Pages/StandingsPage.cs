@@ -2,6 +2,12 @@ using Microsoft.CommandPalette.Extensions;
 using Microsoft.CommandPalette.Extensions.Toolkit;
 using PLcommandpalette.Data;
 using PLcommandpalette.Models;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+
 
 namespace PLcommandpalette.Pages;
 
@@ -22,7 +28,9 @@ internal sealed partial class StandingsPage : AsyncListPage
     protected override async Task<IListItem[]> LoadItemsAsync(CancellationToken ct)
     {
         var rows = await _data.GetStandingsAsync(ct).ConfigureAwait(false);
+    #pragma warning disable IDE0305
         return rows.Select(ToItem).ToArray();
+    #pragma warning restore IDE0305
     }
 
     private static IListItem ToItem(StandingRow r)

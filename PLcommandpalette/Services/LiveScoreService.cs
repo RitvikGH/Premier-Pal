@@ -4,12 +4,13 @@ using System;
 using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;
+using System.Linq;
 
 namespace PLcommandpalette.Services;
 
 //background poller for keeping up with ESPN's API 
 //Doesn't interact with ESPN directly, uses data provider interface. 
-internal sealed class LiveScoreService : IDisposable
+internal sealed partial class LiveScoreService : IDisposable
 {
     private static readonly TimeSpan FastPoll = TimeSpan.FromSeconds(30);
     private static readonly TimeSpan SlowPoll = TimeSpan.FromMinutes(5);

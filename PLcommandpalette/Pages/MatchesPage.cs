@@ -3,6 +3,12 @@ using Microsoft.CommandPalette.Extensions.Toolkit;
 using PLcommandpalette.Data;
 using PLcommandpalette.Models;
 using PLcommandpalette.Services;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+
 
 namespace PLcommandpalette.Pages;
 
@@ -31,6 +37,7 @@ internal sealed partial class MatchesPage : AsyncListPage
             .OrderBy(m => m.IsLive ? 0 : 1)
             .ThenBy(m => m.KickoffUtc)
             .Select(m => ToItem(m, now))
+#pragma warning disable IDE0305
             .ToArray();
     }
 

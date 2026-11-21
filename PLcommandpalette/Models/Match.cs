@@ -1,4 +1,5 @@
-﻿namespace PLcommandpalette.Models;
+﻿using System;
+namespace PLcommandpalette.Models;
 
 public sealed record Match(
     string Id,

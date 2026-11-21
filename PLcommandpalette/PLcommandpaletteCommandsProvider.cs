@@ -1,5 +1,6 @@
 using Microsoft.CommandPalette.Extensions;
 using Microsoft.CommandPalette.Extensions.Toolkit;
+using System;
 using PLcommandpalette.Data;
 using PLcommandpalette.Data.Espn;
 using PLcommandpalette.Pages;

@@ -1,6 +1,14 @@
 using System.Net.Http.Headers;
+using System.Net.Http;
 using System.Text.Json;
 using PLcommandpalette.Models;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+
+
 
 namespace PLcommandpalette.Data.Espn;
 public sealed class EspnMatchDataProvider : IMatchDataProvider
@@ -9,12 +17,12 @@ public sealed class EspnMatchDataProvider : IMatchDataProvider
     private const string V2Base = "https://site.api.espn.com/apis/v2/sports/soccer/eng.1";
 
     private readonly HttpClient _http;
-
+#pragma warning disable IDE0290
     public EspnMatchDataProvider(HttpClient? http = null)
     {
         _http = http ?? CreateClient();
     }
-
+#pragma warning restore IDE0290
     public async Task<IReadOnlyList<Match>> GetMatchesAsync(DateOnly from, DateOnly to, CancellationToken ct = default)
     {
         var dates = from == to ? $"{from:yyyyMMdd}" : $"{from:yyyyMMdd}-{to:yyyyMMdd}";

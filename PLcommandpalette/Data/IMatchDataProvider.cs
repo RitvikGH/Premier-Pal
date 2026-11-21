@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace PLcommandpalette.Data
 {
-    internal interface IMatchDataProvider
+    public interface IMatchDataProvider
     {
         Task<IReadOnlyList<Match>> GetMatchesAsync(DateOnly from, DateOnly to, CancellationToken ct = default);
 

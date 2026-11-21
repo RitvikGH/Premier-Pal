@@ -1,20 +1,21 @@
 using Microsoft.CommandPalette.Extensions;
 using Microsoft.CommandPalette.Extensions.Toolkit;
 using PLcommandpalette.Services;
+using System.Collections.Generic;
+using System.Linq;
 
 namespace PLcommandpalette.Pages;
 
-/// <summary>
-/// Backs the dock band. Each live match is one dock button ("ARS 2-1 CHE" / "67'").
-/// With no live match it shows a single idle "Premier League" button (greyed-out icon).
-/// Existing buttons are updated in place, so scores change without the band being rebuilt.
-/// </summary>
 internal sealed partial class LiveDockPage : ListPage
 {
     private readonly LiveScoreService _live;
     private readonly ICommand _openCommand;
     private readonly ListItem _idle;
+
+    #pragma warning disable IDE0028
     private readonly Dictionary<string, ListItem> _byMatch = new();
+
+    #pragma warning disable IDE0330
     private readonly object _gate = new();
     private IListItem[] _current;
 
@@ -82,7 +83,7 @@ internal sealed partial class LiveDockPage : ListPage
                 {
                     _byMatch.Remove(stale);
                 }
-
+                #pragma warning disable IDE0305
                 _current = next.ToArray();
             }
 
