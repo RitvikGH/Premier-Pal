@@ -10,6 +10,7 @@ namespace PLcommandpalette.Services;
 
 //background poller for keeping up with ESPN's API 
 //Doesn't interact with ESPN directly, uses data provider interface. 
+
 internal sealed partial class LiveScoreService : IDisposable
 {
     private static readonly TimeSpan FastPoll = TimeSpan.FromSeconds(30);
@@ -27,7 +28,7 @@ internal sealed partial class LiveScoreService : IDisposable
         _provider = provider;
     }
 
-    // checks for event chnages 
+    /// <summary>Raised (on a background thread) when the set of live matches or any score/minute changes.</summary>
     public event EventHandler? Changed;
 
     public IReadOnlyList<Match> LiveMatches => _live;
@@ -53,7 +54,7 @@ internal sealed partial class LiveScoreService : IDisposable
             try
             {
                 var today = DateOnly.FromDateTime(DateTime.UtcNow);
-                var matches = await _provider.GetMatchesAsync(today.AddDays(-1), today.AddDays(1), ct).ConfigureAwait(false);
+                var matches = await _provider.GetMatchesAsync(today.AddDays(-1), today, ct).ConfigureAwait(false);
                 failures = 0;
                 Publish(matches.Where(m => m.IsLive).OrderBy(m => m.KickoffUtc).ToList());
                 delay = NextDelay(matches, DateTimeOffset.UtcNow);
@@ -67,7 +68,7 @@ internal sealed partial class LiveScoreService : IDisposable
                 failures++;
                 if (failures >= 3)
                 {
-                    // Don't show old scores forever if the feed is down
+                    // Don't show stale scores forever if the feed is down.
                     Publish([]);
                 }
 
