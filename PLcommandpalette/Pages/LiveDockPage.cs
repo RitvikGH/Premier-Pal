@@ -27,7 +27,7 @@ internal sealed partial class LiveDockPage : ListPage
         Id = Ids.DockLivePage;
         Title = "Premier League Live";
         Name = "Open";
-        Icon = Icons.PremierLeague;
+        Icon = Icons.PremierLeagueIdle;
 
         _idle = new ListItem(openCommand)
         {

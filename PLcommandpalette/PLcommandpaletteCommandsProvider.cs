@@ -19,10 +19,10 @@ public partial class PLcommandpaletteCommandsProvider : CommandProvider
         Id = Ids.Provider;
         Icon = Icons.PremierLeague;
 
-        // >>> The ONLY line that names a concrete data provider. Swap it to change sources. <<<
+        //The ONLY line that names a concrete data provider. Swap it to change sources
         IMatchDataProvider source = new EspnMatchDataProvider();
 
-        // Pages share a cached view; the live poller talks to the source directly so it's always fresh.
+        // Pages share a cached view 
         IMatchDataProvider cached = new CachingMatchDataProvider(source, TimeSpan.FromSeconds(30), TimeSpan.FromMinutes(5));
 
         var matchesPage = new MatchesPage(cached);
