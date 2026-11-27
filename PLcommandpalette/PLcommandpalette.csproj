@@ -17,6 +17,7 @@
   <ItemGroup>
     <None Remove="Assets\PremierLeague.png" />
     <None Remove="Assets\PremierLeagueGrey.png" />
+    <None Remove="Assets\StoreLogo.png" />
   </ItemGroup>
 
   <ItemGroup>
