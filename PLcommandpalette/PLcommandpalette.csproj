@@ -1,5 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+	  <AppxPackageIdentityName>
+		  <Identity Name="BrokePixelLabs.Premier-Pal" />
+	  </AppxPackageIdentityName>
+	  <AppxPackagePublisher>
+		  <Identity Publisher="CN=C954AFED-E6C2-4D39-9415-86AF43D8D269" />
+	  </AppxPackagePublisher>
+	  <AppxPackageVersion>1.0.0.0</AppxPackageVersion>
     <OutputType>WinExe</OutputType>
     <RootNamespace>PLcommandpalette</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
