@@ -19,6 +19,15 @@
 - **Current team standings**: view the up-to-date league table.
 - **Fixtures**: look at upcoming and recent matches.
 
+## Screenshots
+<img width="156" height="38" alt="Screenshot 2026-11-28 020454" src="https://github.com/user-attachments/assets/9e9b63bc-c7a3-4c1e-b91c-6bcc6b70809c" />
+
+<img width="776" height="454" alt="Screenshot 2026-11-28 020659" src="https://github.com/user-attachments/assets/15d2fb97-b5d1-4a87-9231-59a735297035" />
+
+<img width="770" height="455" alt="Screenshot 2026-11-28 020610" src="https://github.com/user-attachments/assets/07ca2daa-add5-4411-bded-b569b4b0f1a6" />
+
+
+
 ## Dock support
 
 Premier-Pal adds a live-score band to the Command Palette dock.
