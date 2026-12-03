@@ -9,15 +9,14 @@
   IgnorableNamespaces="uap uap3 rescap">
 
   <Identity
-    Name="PLcommandpalette"
-    Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
-    Version="0.0.1.0" />
-  <!-- When you're ready to publish your extension, you'll need to change the
-       Publisher= to match your own identity -->
+    Name="BrokePixelLabs.Premier-Pal"
+    Publisher="CN=C954AFED-E6C2-4D39-9415-86AF43D8D269"
+    Version="1.0.0.0" />
+  
 
   <Properties>
-    <DisplayName>Premier League command palette extension</DisplayName>
-    <PublisherDisplayName>A Lone Developer</PublisherDisplayName>
+    <DisplayName>Premier-Pal</DisplayName>
+    <PublisherDisplayName>Broke Pixel Labs</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
 
