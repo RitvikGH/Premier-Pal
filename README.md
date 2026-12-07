@@ -1,4 +1,4 @@
-﻿ # Premier-Pal : a premier league command palette extension for Microsoft powertoys
+ # Premier-Pal : a premier league command palette extension for Microsoft powertoys
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue.svg)
@@ -30,6 +30,8 @@
 ## Dock support
 
 <img width="156" height="38" alt="Screenshot 2026-11-28 020454" src="https://github.com/user-attachments/assets/0eeaccd4-594e-4f92-abd1-b7f65c870410" />
+
+<img width="1440" height="40" alt="Screenshot 2026-11-28 020448" src="https://github.com/user-attachments/assets/5a09602e-e14c-430a-a569-5691f62e2307" />
 
 
 Premier-Pal adds a live-score band to the Command Palette dock.
