@@ -42,6 +42,8 @@ Premier-Pal adds a live-score band to the Command Palette dock.
 
 ## Getting started
 
+The extension is available to download from the Microsoft store : https://apps.microsoft.com/detail/9NKSBR1Q69XC?hl=en-in&gl=IN&ocid=pdpshare
+
 ### Requirements
 
 - Windows 10 or 11
